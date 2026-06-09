@@ -1,0 +1,41 @@
+/* aplicamos primero un estilo global */
+body {
+    /* color de fondo para toda la pagina, porque está en el body, toda la pagina */
+    background-color: rgb(221, 231, 247);
+    /* fuente principal del sitio */
+    font-family: Arial, Helvetica, sans-serif;
+    /* centra el contenido del sitio */
+    text-align: center;
+}
+
+section{
+    /* fondo blanco para resaltar la sección */
+    background-color: white;
+    /* creamos un margen entre section y los elementos que lo rodean */
+    margin: 30px;
+    /* espacio interior entre el borde del section y el contenido de este */
+    padding:20px;
+    /* creamos un borde fino solido y de color */
+    border: 1px solid red;
+    /* esquinas del bordes redondeados */
+    border-radius: 10px;
+}
+
+h1{
+    color: navy;
+}
+
+button{
+    background-color: blue;
+    color:white;
+    padding:10px;
+    border-radius: 5px;
+}
+
+
+
+
+
+
+
+
